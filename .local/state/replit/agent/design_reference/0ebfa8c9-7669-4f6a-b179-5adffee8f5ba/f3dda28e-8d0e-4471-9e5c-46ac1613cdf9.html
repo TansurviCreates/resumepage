@@ -1,0 +1,426 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanmay Chaudhari - Resume | Aspiring Computer Engineer</title>
+    <meta name="description" content="Resume of Tanmay Chaudhari, an aspiring computer engineer and tech innovator with entrepreneurial background and strong technical skills.">
+    <meta name="keywords" content="Tanmay Chaudhari, Computer Engineer, Resume, Tech Innovator, Programming, Web Development">
+    <meta name="author" content="Tanmay Chaudhari">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#2563eb',
+                        'secondary': '#64748b',
+                        'accent': '#0ea5e9',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @media print {
+            body { print-color-adjust: exact; }
+            .no-print { display: none !important; }
+            .print-break { page-break-before: always; }
+            .shadow-lg { box-shadow: none !important; }
+            .bg-gradient-to-r { background: #2563eb !important; }
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        .skill-bar {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(90deg, #2563eb, #0ea5e9);
+            transition: width 2s ease-in-out;
+            width: 0%;
+        }
+        
+        .hover-lift {
+            transition: transform 0.2s ease-in-out;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- @COMPONENT: Header -->
+    <header class="bg-gradient-to-r from-primary to-accent text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4" data-bind="user.fullName">Tanmay Chaudhari</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90" data-bind="user.title">Aspiring Computer Engineer | Tech Innovator & Problem Solver</p>
+            
+            <!-- Contact Information -->
+            <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm md:text-base">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-envelope"></i>
+                    <span data-bind="user.email">tanmay.chaudhari@email.com</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-phone"></i>
+                    <span data-bind="user.phone">+91 9876543210</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span data-bind="user.location">Pune, India</span>
+                </div>
+            </div>
+            
+            <button onclick="window.print()" class="no-print mt-6 bg-white text-primary px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                <i class="fas fa-download mr-2"></i>Download PDF
+            </button>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <main class="max-w-4xl mx-auto px-4 py-12 space-y-12">
+        
+        <!-- @COMPONENT: ProfessionalSummary -->
+        <section class="bg-white rounded-lg shadow-lg p-8 hover-lift">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-primary pb-2">
+                <i class="fas fa-user-circle text-primary mr-3"></i>Professional Summary
+            </h2>
+            <p class="text-gray-700 text-lg leading-relaxed" data-bind="user.summary">
+                Passionate and driven computer engineering student with a strong foundation in programming and problem-solving. 
+                Experienced entrepreneur with a proven track record of building and managing tech-driven businesses. 
+                Combines technical expertise with business acumen to create innovative solutions. Eager to contribute to 
+                cutting-edge technology projects and drive digital transformation initiatives.
+            </p>
+        </section>
+        <!-- @END_COMPONENT: ProfessionalSummary -->
+
+        <!-- @COMPONENT: Skills -->
+        <section class="bg-white rounded-lg shadow-lg p-8 hover-lift">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-primary pb-2">
+                <i class="fas fa-code text-primary mr-3"></i>Technical Skills
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Programming Languages -->
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Programming Languages</h3>
+                    <div class="space-y-4">
+                        <!-- @MAP: skills.programming.map(skill => ( -->
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Python</span>
+                                <span class="text-sm text-gray-600">90%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">JavaScript</span>
+                                <span class="text-sm text-gray-600">85%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Java</span>
+                                <span class="text-sm text-gray-600">80%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="80"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">C++</span>
+                                <span class="text-sm text-gray-600">75%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="75"></div>
+                            </div>
+                        </div>
+                        <!-- @END_MAP )) -->
+                    </div>
+                </div>
+                
+                <!-- Technical Skills -->
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Technical Expertise</h3>
+                    <div class="space-y-4">
+                        <!-- @MAP: skills.technical.map(skill => ( -->
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Web Development</span>
+                                <span class="text-sm text-gray-600">88%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="88"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Database Management</span>
+                                <span class="text-sm text-gray-600">82%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="82"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Data Structures & Algorithms</span>
+                                <span class="text-sm text-gray-600">85%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div data-bind="skill.name">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium text-gray-700">Problem Solving</span>
+                                <span class="text-sm text-gray-600">92%</span>
+                            </div>
+                            <div class="skill-bar bg-gray-200 rounded-full h-3">
+                                <div class="skill-progress rounded-full" data-skill="92"></div>
+                            </div>
+                        </div>
+                        <!-- @END_MAP )) -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- @END_COMPONENT: Skills -->
+
+        <!-- @COMPONENT: Experience -->
+        <section class="bg-white rounded-lg shadow-lg p-8 hover-lift">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-primary pb-2">
+                <i class="fas fa-briefcase text-primary mr-3"></i>Experience
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- @MAP: experience.map(job => ( -->
+                <div class="border-l-4 border-primary pl-6 relative" data-bind="job.title">
+                    <div class="absolute w-4 h-4 bg-primary rounded-full -left-2 top-0"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Entrepreneur & Tech Innovator</h3>
+                        <span class="text-sm font-medium text-accent bg-blue-100 px-3 py-1 rounded-full">2020 - Present</span>
+                    </div>
+                    <p class="text-gray-600 font-medium mb-3">Self-Employed | Various Tech Ventures</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-primary mr-2 mt-1 text-sm"></i>
+                            Founded and managed multiple technology-driven businesses, demonstrating leadership and business acumen
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-primary mr-2 mt-1 text-sm"></i>
+                            Developed innovative solutions for real-world problems using programming and analytical skills
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-primary mr-2 mt-1 text-sm"></i>
+                            Managed project lifecycles from conception to deployment, ensuring timely delivery and quality standards
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-primary mr-2 mt-1 text-sm"></i>
+                            Collaborated with diverse teams and stakeholders to achieve business objectives
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="border-l-4 border-secondary pl-6 relative" data-bind="job.title">
+                    <div class="absolute w-4 h-4 bg-secondary rounded-full -left-2 top-0"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Freelance Developer</h3>
+                        <span class="text-sm font-medium text-secondary bg-gray-100 px-3 py-1 rounded-full">2019 - 2020</span>
+                    </div>
+                    <p class="text-gray-600 font-medium mb-3">Independent Contractor | Remote</p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-secondary mr-2 mt-1 text-sm"></i>
+                            Developed custom web applications and software solutions for small businesses
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-secondary mr-2 mt-1 text-sm"></i>
+                            Gained experience in client communication, requirement gathering, and project management
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-arrow-right text-secondary mr-2 mt-1 text-sm"></i>
+                            Built proficiency in multiple programming languages and development frameworks
+                        </li>
+                    </ul>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </section>
+        <!-- @END_COMPONENT: Experience -->
+
+        <!-- @COMPONENT: Education -->
+        <section class="bg-white rounded-lg shadow-lg p-8 hover-lift">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-primary pb-2">
+                <i class="fas fa-graduation-cap text-primary mr-3"></i>Education
+            </h2>
+            
+            <div class="space-y-6">
+                <!-- @MAP: education.map(degree => ( -->
+                <div class="border-l-4 border-primary pl-6 relative" data-bind="degree.title">
+                    <div class="absolute w-4 h-4 bg-primary rounded-full -left-2 top-0"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Diploma in Computer Engineering</h3>
+                        <span class="text-sm font-medium text-accent bg-blue-100 px-3 py-1 rounded-full">2021 - 2024</span>
+                    </div>
+                    <p class="text-gray-600 font-medium mb-2">Government Polytechnic, Pune</p>
+                    <p class="text-gray-700">
+                        Currently pursuing comprehensive study in computer engineering fundamentals, including programming, 
+                        data structures, algorithms, database management, and software development methodologies.
+                    </p>
+                </div>
+                
+                <div class="border-l-4 border-secondary pl-6 relative" data-bind="degree.title">
+                    <div class="absolute w-4 h-4 bg-secondary rounded-full -left-2 top-0"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
+                        <h3 class="text-xl font-bold text-gray-800">Higher Secondary Certificate (HSC)</h3>
+                        <span class="text-sm font-medium text-secondary bg-gray-100 px-3 py-1 rounded-full">2019 - 2021</span>
+                    </div>
+                    <p class="text-gray-600 font-medium mb-2">Maharashtra State Board</p>
+                    <p class="text-gray-700">
+                        Completed science stream with focus on mathematics and computer science, building strong analytical 
+                        and logical reasoning foundations.
+                    </p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </section>
+        <!-- @END_COMPONENT: Education -->
+
+        <!-- @COMPONENT: Certificates -->
+        <section class="bg-white rounded-lg shadow-lg p-8 hover-lift">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-primary pb-2">
+                <i class="fas fa-certificate text-primary mr-3"></i>Certificates & Achievements
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- @MAP: certificates.map(cert => ( -->
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-primary hover-lift" data-bind="cert.title">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Python Programming Certification</h3>
+                    <p class="text-gray-600 text-sm mb-2">Online Learning Platform | 2023</p>
+                    <p class="text-gray-700 text-sm">Advanced certification in Python programming covering OOP, data structures, and web frameworks.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-accent hover-lift" data-bind="cert.title">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Web Development Bootcamp</h3>
+                    <p class="text-gray-600 text-sm mb-2">Tech Academy | 2022</p>
+                    <p class="text-gray-700 text-sm">Comprehensive training in HTML, CSS, JavaScript, and modern web development frameworks.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-secondary hover-lift" data-bind="cert.title">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Database Management Systems</h3>
+                    <p class="text-gray-600 text-sm mb-2">University Course | 2023</p>
+                    <p class="text-gray-700 text-sm">Specialized training in SQL, database design, and management system optimization.</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-primary hover-lift" data-bind="cert.title">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Academic Excellence Award</h3>
+                    <p class="text-gray-600 text-sm mb-2">Government Polytechnic | 2022</p>
+                    <p class="text-gray-700 text-sm">Recognition for outstanding academic performance and consistent high grades.</p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </section>
+        <!-- @END_COMPONENT: Certificates -->
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-16 no-print">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-gray-300">
+                © 2024 Tanmay Chaudhari. All rights reserved. | 
+                <span class="text-accent">Ready to innovate and contribute to cutting-edge technology projects.</span>
+            </p>
+            <div class="mt-4 flex justify-center gap-6">
+                <a href="mailto:tanmay.chaudhari@email.com" class="text-gray-300 hover:text-accent transition-colors">
+                    <i class="fas fa-envelope text-xl"></i>
+                </a>
+                <a href="tel:+919876543210" class="text-gray-300 hover:text-accent transition-colors">
+                    <i class="fas fa-phone text-xl"></i>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                    <i class="fab fa-linkedin text-xl"></i>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-accent transition-colors">
+                    <i class="fab fa-github text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Skill bar animations
+        (function() {
+            function animateSkillBars() {
+                const skillBars = document.querySelectorAll('.skill-progress');
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const skillLevel = entry.target.getAttribute('data-skill');
+                            entry.target.style.width = skillLevel + '%';
+                        }
+                    });
+                }, { threshold: 0.5 });
+                
+                skillBars.forEach(bar => observer.observe(bar));
+            }
+            
+            // Initialize animations when page loads
+            document.addEventListener('DOMContentLoaded', animateSkillBars);
+        })();
+        
+        // Smooth scroll for anchor links
+        (function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        })();
+        
+        // Print functionality enhancement
+        (function() {
+            window.addEventListener('beforeprint', function() {
+                // Ensure all skill bars are fully visible for print
+                document.querySelectorAll('.skill-progress').forEach(bar => {
+                    const skillLevel = bar.getAttribute('data-skill');
+                    bar.style.width = skillLevel + '%';
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
