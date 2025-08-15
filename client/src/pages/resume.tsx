@@ -24,14 +24,9 @@ import {
 import { 
   SiHtml5, 
   SiCss3, 
-  SiReact, 
-  SiNodedotjs, 
-  SiMysql, 
-  SiGit,
   SiJavascript,
-  SiPython,
-  SiJava,
-  SiCplusplus
+  SiC,
+  SiLinux
 } from "react-icons/si";
 
 const Resume = () => {
@@ -61,19 +56,20 @@ const Resume = () => {
   }, []);
 
   const skills = [
-    { name: "Python", percentage: 85 },
+    { name: "C Programming", percentage: 85 },
+    { name: "HTML", percentage: 90 },
+    { name: "CSS", percentage: 85 },
     { name: "JavaScript", percentage: 80 },
-    { name: "Java", percentage: 75 },
-    { name: "C++", percentage: 70 },
+    { name: "Luau (Lua 5.1)", percentage: 75 },
   ];
 
   const technologies = [
-    { name: "HTML5", icon: SiHtml5, color: "text-orange-500" },
-    { name: "CSS3", icon: SiCss3, color: "text-blue-500" },
-    { name: "React", icon: SiReact, color: "text-cyan-500" },
-    { name: "Node.js", icon: SiNodedotjs, color: "text-green-500" },
-    { name: "MySQL", icon: Database, color: "text-blue-600" },
-    { name: "Git", icon: GitBranch, color: "text-red-500" },
+    { name: "Web Development", icon: Globe, color: "text-green-600" },
+    { name: "UI Design", icon: Globe, color: "text-purple-600" },
+    { name: "Linux Basics", icon: SiLinux, color: "text-gray-700" },
+    { name: "System Management", icon: Database, color: "text-blue-600" },
+    { name: "Electronics", icon: GitBranch, color: "text-orange-500" },
+    { name: "Problem Solving", icon: ChevronRight, color: "text-green-500" },
   ];
 
   return (
@@ -81,7 +77,7 @@ const Resume = () => {
       <Navigation />
 
       {/* Header */}
-      <header className="pt-24 pb-16 bg-gradient-to-br from-primary to-gray-800 text-white" data-testid="hero-section">
+      <header className="pt-24 pb-16 bg-gradient-to-br from-purple-600 via-pink-500 to-blue-600 dark:from-purple-800 dark:via-pink-700 dark:to-blue-800 text-white" data-testid="hero-section">
         <div className="container mx-auto px-6 text-center">
           <div className="mb-8">
             {/* Professional avatar placeholder */}
@@ -91,7 +87,7 @@ const Resume = () => {
             <h1 className="text-4xl md:text-5xl font-bold mb-4 fade-in" data-testid="name-heading">
               Tanmay Chaudhari
             </h1>
-            <p className="text-xl md:text-2xl text-blue-200 font-light fade-in" data-testid="tagline">
+            <p className="text-xl md:text-2xl text-purple-200 dark:text-pink-200 font-light fade-in" data-testid="tagline">
               Aspiring Computer Engineer | Tech innovator & problem solver
             </p>
           </div>
@@ -99,20 +95,16 @@ const Resume = () => {
           {/* Contact Information */}
           <div className="flex flex-wrap justify-center gap-6 text-sm md:text-base" data-testid="contact-info">
             <div className="flex items-center space-x-2" data-testid="contact-email">
-              <Mail className="text-blue-300 h-4 w-4" />
-              <span>tanmay.chaudhari@email.com</span>
+              <Mail className="text-purple-300 dark:text-pink-300 h-4 w-4" />
+              <span>realtanmay2124@gmail.com</span>
             </div>
             <div className="flex items-center space-x-2" data-testid="contact-phone">
-              <Phone className="text-blue-300 h-4 w-4" />
-              <span>+91 9876543210</span>
+              <Phone className="text-purple-300 dark:text-pink-300 h-4 w-4" />
+              <span>+91 7020356910</span>
             </div>
             <div className="flex items-center space-x-2" data-testid="contact-location">
-              <MapPin className="text-blue-300 h-4 w-4" />
+              <MapPin className="text-purple-300 dark:text-pink-300 h-4 w-4" />
               <span>Pune, India</span>
-            </div>
-            <div className="flex items-center space-x-2" data-testid="contact-linkedin">
-              <Linkedin className="text-blue-300 h-4 w-4" />
-              <span>linkedin.com/in/tanmay-chaudhari</span>
             </div>
           </div>
         </div>
@@ -125,14 +117,13 @@ const Resume = () => {
             <User className="mr-3 text-secondary h-8 w-8" />
             Professional Summary
           </h2>
-          <Card className="bg-white shadow-sm border border-gray-100">
+          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
             <CardContent className="p-8">
-              <p className="text-lg leading-relaxed text-gray-700" data-testid="summary-text">
-                Passionate computer engineering student with a strong foundation in programming and technology innovation.
-                Demonstrated entrepreneurial spirit and problem-solving abilities. Committed to leveraging technology
-                to create meaningful solutions and drive digital transformation. Actively pursuing advanced knowledge
-                in software development, algorithms, and emerging technologies while building practical experience
-                through hands-on projects and continuous learning.
+              <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-300" data-testid="summary-text">
+                Motivated and detail-oriented diploma student in computer engineering with a passion for software development, 
+                electronics, and creative problem solving. Skilled in programming, web development and innovative tech projects. 
+                Eager to contribute technical expertise and creativity to impactful projects and continuously expand knowledge 
+                in emerging technologies.
               </p>
             </CardContent>
           </Card>
@@ -144,12 +135,12 @@ const Resume = () => {
             <Code className="mr-3 text-secondary h-8 w-8" />
             Technical Skills
           </h2>
-          <Card className="bg-white shadow-sm border border-gray-100">
+          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
             <CardContent className="p-8">
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <h3 className="text-xl font-semibold mb-6 text-gray-800" data-testid="programming-languages-heading">
-                    Programming Languages
+                  <h3 className="text-xl font-semibold mb-6 text-gray-800 dark:text-gray-200" data-testid="programming-languages-heading">
+                    Programming & Core Skills
                   </h3>
                   <div className="space-y-4" data-testid="programming-languages-list">
                     {skills.map((skill) => (
@@ -163,8 +154,8 @@ const Resume = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-semibold mb-6 text-gray-800" data-testid="technologies-heading">
-                    Technologies & Tools
+                  <h3 className="text-xl font-semibold mb-6 text-gray-800 dark:text-gray-200" data-testid="technologies-heading">
+                    Additional Skills & Areas
                   </h3>
                   <div className="grid grid-cols-2 gap-4" data-testid="technologies-grid">
                     {technologies.map((tech) => {
@@ -172,7 +163,7 @@ const Resume = () => {
                       return (
                         <div
                           key={tech.name}
-                          className="bg-gray-50 rounded-lg p-3 text-center hover:bg-gray-100 transition-colors"
+                          className="bg-purple-50/70 dark:bg-purple-900/30 backdrop-blur-sm rounded-lg p-3 text-center hover:bg-purple-100/70 dark:hover:bg-purple-800/40 transition-colors"
                           data-testid={`tech-${tech.name.toLowerCase().replace(/\./g, '')}`}
                         >
                           <IconComponent className={`text-2xl ${tech.color} mb-2 mx-auto`} />
@@ -194,69 +185,37 @@ const Resume = () => {
             Experience
           </h2>
           <div className="space-y-6">
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="experience-entrepreneur">
+            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="experience-entrepreneur">
               <CardContent className="p-8">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-800" data-testid="job-title-entrepreneur">
-                      Tech Entrepreneur & Innovator
+                    <h3 className="text-xl font-semibold text-gray-800 dark:text-gray-200" data-testid="job-title-entrepreneur">
+                      Entrepreneur
                     </h3>
                     <p className="text-secondary font-medium" data-testid="company-entrepreneur">
-                      Self-Employed
+                      Self Employed
                     </p>
                   </div>
-                  <div className="text-gray-600 mt-2 md:mt-0" data-testid="duration-entrepreneur">
-                    <span className="text-sm">2023 - Present</span>
+                  <div className="text-gray-600 dark:text-gray-400 mt-2 md:mt-0" data-testid="duration-entrepreneur">
+                    <span className="text-sm">Present</span>
                   </div>
                 </div>
-                <ul className="space-y-2 text-gray-700" data-testid="responsibilities-entrepreneur">
+                <ul className="space-y-2 text-gray-700 dark:text-gray-300" data-testid="responsibilities-entrepreneur">
                   <li className="flex items-start">
                     <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Developed and launched innovative tech solutions addressing real-world problems
+                    Developing innovative technology solutions and exploring entrepreneurial opportunities
                   </li>
                   <li className="flex items-start">
                     <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Led product development from concept to deployment using agile methodologies
+                    Building projects with modern programming languages and frameworks
                   </li>
                   <li className="flex items-start">
                     <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Collaborated with cross-functional teams to deliver scalable software solutions
+                    Focusing on creative problem-solving and technical skill development
                   </li>
                   <li className="flex items-start">
                     <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Implemented modern web technologies and best practices for optimal performance
-                  </li>
-                </ul>
-              </CardContent>
-            </Card>
-
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="experience-freelance">
-              <CardContent className="p-8">
-                <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                  <div>
-                    <h3 className="text-xl font-semibold text-gray-800" data-testid="job-title-freelance">
-                      Freelance Developer
-                    </h3>
-                    <p className="text-secondary font-medium" data-testid="company-freelance">
-                      Various Clients
-                    </p>
-                  </div>
-                  <div className="text-gray-600 mt-2 md:mt-0" data-testid="duration-freelance">
-                    <span className="text-sm">2022 - 2023</span>
-                  </div>
-                </div>
-                <ul className="space-y-2 text-gray-700" data-testid="responsibilities-freelance">
-                  <li className="flex items-start">
-                    <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Created responsive web applications for small businesses and startups
-                  </li>
-                  <li className="flex items-start">
-                    <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Provided technical consulting and solution architecture services
-                  </li>
-                  <li className="flex items-start">
-                    <ChevronRight className="text-accent mr-3 mt-1 h-4 w-4 flex-shrink-0" />
-                    Maintained 98% client satisfaction rate through quality deliverables
+                    Combining technical expertise with innovative thinking for impactful projects
                   </li>
                 </ul>
               </CardContent>
@@ -270,21 +229,21 @@ const Resume = () => {
             <GraduationCap className="mr-3 text-secondary h-8 w-8" />
             Education
           </h2>
-          <Card className="bg-white shadow-sm border border-gray-100">
+          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
             <CardContent className="p-8">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                 <div>
-                  <h3 className="text-xl font-semibold text-gray-800" data-testid="degree-title">
+                  <h3 className="text-xl font-semibold text-gray-800 dark:text-gray-200" data-testid="degree-title">
                     Diploma in Computer Engineering
                   </h3>
                   <p className="text-secondary font-medium" data-testid="institution-name">
-                    Dr. Dy Patil College, YB Patil Polytechnic
+                    Dr. Dy Patil College; YB Patil Polytechnic
                   </p>
-                  <p className="text-gray-600" data-testid="institution-location">
+                  <p className="text-gray-600 dark:text-gray-400" data-testid="institution-location">
                     Pune, India
                   </p>
                 </div>
-                <div className="text-gray-600 mt-2 md:mt-0" data-testid="education-duration">
+                <div className="text-gray-600 dark:text-gray-400 mt-2 md:mt-0" data-testid="education-duration">
                   <span className="text-sm">2025 - Present</span>
                 </div>
               </div>
@@ -303,7 +262,7 @@ const Resume = () => {
                   ].map((course) => (
                     <div
                       key={course}
-                      className="bg-gray-50 rounded-lg px-3 py-2 text-sm text-center"
+                      className="bg-purple-50/70 dark:bg-purple-900/30 backdrop-blur-sm rounded-lg px-3 py-2 text-sm text-center"
                       data-testid={`course-${course.toLowerCase().replace(/\s+/g, '-')}`}
                     >
                       {course}
@@ -322,90 +281,46 @@ const Resume = () => {
             Certificates & Achievements
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="certificate-math">
+            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="certificate-math">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
                   <div className="bg-accent/10 rounded-lg p-3 mr-4">
                     <Calculator className="text-accent h-6 w-6" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-800" data-testid="cert-title-math">
-                      Advanced Mathematics
+                    <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-200" data-testid="cert-title-math">
+                      Basic & Advanced Maths
                     </h3>
-                    <p className="text-gray-600 text-sm" data-testid="cert-issuer-math">
-                      Academic Excellence
+                    <p className="text-gray-600 dark:text-gray-400 text-sm" data-testid="cert-issuer-math">
+                      Academic Certification
                     </p>
                   </div>
                 </div>
-                <p className="text-gray-700 text-sm" data-testid="cert-description-math">
-                  Demonstrated proficiency in advanced mathematical concepts including calculus,
-                  discrete mathematics, and linear algebra essential for computer engineering.
+                <p className="text-gray-700 dark:text-gray-300 text-sm" data-testid="cert-description-math">
+                  Completed comprehensive mathematics certification covering fundamental and advanced 
+                  mathematical concepts essential for computer engineering applications.
                 </p>
               </CardContent>
             </Card>
 
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="certificate-science">
+            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="certificate-science">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
                   <div className="bg-secondary/10 rounded-lg p-3 mr-4">
                     <FlaskConical className="text-secondary h-6 w-6" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-800" data-testid="cert-title-science">
-                      Science Fundamentals
+                    <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-200" data-testid="cert-title-science">
+                      Basic & Advanced Science
                     </h3>
-                    <p className="text-gray-600 text-sm" data-testid="cert-issuer-science">
-                      Academic Excellence
+                    <p className="text-gray-600 dark:text-gray-400 text-sm" data-testid="cert-issuer-science">
+                      Academic Certification
                     </p>
                   </div>
                 </div>
-                <p className="text-gray-700 text-sm" data-testid="cert-description-science">
-                  Strong foundation in physics and chemistry principles that support
-                  understanding of computer hardware and electronic systems.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="certificate-programming">
-              <CardContent className="p-6">
-                <div className="flex items-center mb-4">
-                  <div className="bg-primary/10 rounded-lg p-3 mr-4">
-                    <Code className="text-primary h-6 w-6" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-800" data-testid="cert-title-programming">
-                      Programming Fundamentals
-                    </h3>
-                    <p className="text-gray-600 text-sm" data-testid="cert-issuer-programming">
-                      Self-Certification
-                    </p>
-                  </div>
-                </div>
-                <p className="text-gray-700 text-sm" data-testid="cert-description-programming">
-                  Completed comprehensive programming courses covering multiple languages
-                  and development frameworks through online platforms.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow" data-testid="certificate-problemsolving">
-              <CardContent className="p-6">
-                <div className="flex items-center mb-4">
-                  <div className="bg-orange-100 rounded-lg p-3 mr-4">
-                    <Trophy className="text-orange-500 h-6 w-6" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-gray-800" data-testid="cert-title-problemsolving">
-                      Problem Solving
-                    </h3>
-                    <p className="text-gray-600 text-sm" data-testid="cert-issuer-problemsolving">
-                      Competitive Programming
-                    </p>
-                  </div>
-                </div>
-                <p className="text-gray-700 text-sm" data-testid="cert-description-problemsolving">
-                  Active participant in coding competitions and hackathons,
-                  developing algorithmic thinking and innovative solution approaches.
+                <p className="text-gray-700 dark:text-gray-300 text-sm" data-testid="cert-description-science">
+                  Achieved certification in fundamental and advanced science principles including 
+                  physics and chemistry concepts supporting computer engineering studies.
                 </p>
               </CardContent>
             </Card>
@@ -413,34 +328,23 @@ const Resume = () => {
         </section>
 
         {/* Call to Action */}
-        <section className="text-center bg-gradient-to-r from-secondary to-blue-600 rounded-xl p-8 text-white no-print" data-testid="cta-section">
+        <section className="text-center bg-gradient-to-r from-purple-600 via-pink-500 to-blue-600 dark:from-purple-800 dark:via-pink-700 dark:to-blue-800 rounded-xl p-8 text-white no-print" data-testid="cta-section">
           <h2 className="text-2xl font-bold mb-4" data-testid="cta-heading">
             Let's Connect!
           </h2>
-          <p className="text-blue-100 mb-6" data-testid="cta-description">
+          <p className="text-purple-100 dark:text-pink-100 mb-6" data-testid="cta-description">
             I'm always excited to discuss new opportunities and innovative projects.
             Feel free to reach out for collaborations or just a tech conversation.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button
-              className="bg-white text-secondary hover:bg-gray-100"
+              className="bg-white text-purple-600 hover:bg-gray-100"
               data-testid="button-send-email"
               asChild
             >
-              <a href="mailto:tanmay.chaudhari@email.com">
+              <a href="mailto:realtanmay2124@gmail.com">
                 <Mail className="mr-2 h-4 w-4" />
                 Send Email
-              </a>
-            </Button>
-            <Button
-              variant="outline"
-              className="bg-white/20 text-white border-white/30 hover:bg-white/30"
-              data-testid="button-linkedin-profile"
-              asChild
-            >
-              <a href="#" target="_blank" rel="noopener noreferrer">
-                <Linkedin className="mr-2 h-4 w-4" />
-                LinkedIn Profile
               </a>
             </Button>
           </div>
