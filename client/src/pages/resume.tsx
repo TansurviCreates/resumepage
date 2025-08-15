@@ -77,7 +77,7 @@ const Resume = () => {
       <Navigation />
 
       {/* Header */}
-      <header className="pt-24 pb-16 bg-gradient-to-br from-purple-600 via-pink-500 to-blue-600 dark:from-purple-800 dark:via-pink-700 dark:to-blue-800 text-white" data-testid="hero-section">
+      <header className="pt-24 pb-16 bg-gradient-to-br from-slate-700 via-blue-600/90 to-purple-600/90 dark:from-slate-800 dark:via-blue-700/90 dark:to-purple-700/90 text-white" data-testid="hero-section">
         <div className="container mx-auto px-6 text-center">
           <div className="mb-8">
             {/* Professional avatar placeholder */}
@@ -87,7 +87,7 @@ const Resume = () => {
             <h1 className="text-4xl md:text-5xl font-bold mb-4 fade-in" data-testid="name-heading">
               Tanmay Chaudhari
             </h1>
-            <p className="text-xl md:text-2xl text-purple-200 dark:text-pink-200 font-light fade-in" data-testid="tagline">
+            <p className="text-xl md:text-2xl text-blue-100 dark:text-purple-200 font-light fade-in" data-testid="tagline">
               Aspiring Computer Engineer | Tech innovator & problem solver
             </p>
           </div>
@@ -95,15 +95,15 @@ const Resume = () => {
           {/* Contact Information */}
           <div className="flex flex-wrap justify-center gap-6 text-sm md:text-base" data-testid="contact-info">
             <div className="flex items-center space-x-2" data-testid="contact-email">
-              <Mail className="text-purple-300 dark:text-pink-300 h-4 w-4" />
+              <Mail className="text-blue-200 dark:text-purple-300 h-4 w-4" />
               <span>realtanmay2124@gmail.com</span>
             </div>
             <div className="flex items-center space-x-2" data-testid="contact-phone">
-              <Phone className="text-purple-300 dark:text-pink-300 h-4 w-4" />
+              <Phone className="text-blue-200 dark:text-purple-300 h-4 w-4" />
               <span>+91 7020356910</span>
             </div>
             <div className="flex items-center space-x-2" data-testid="contact-location">
-              <MapPin className="text-purple-300 dark:text-pink-300 h-4 w-4" />
+              <MapPin className="text-blue-200 dark:text-purple-300 h-4 w-4" />
               <span>Pune, India</span>
             </div>
           </div>
@@ -117,7 +117,7 @@ const Resume = () => {
             <User className="mr-3 text-secondary h-8 w-8" />
             Professional Summary
           </h2>
-          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
+          <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40">
             <CardContent className="p-8">
               <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-300" data-testid="summary-text">
                 Motivated and detail-oriented diploma student in computer engineering with a passion for software development, 
@@ -135,7 +135,7 @@ const Resume = () => {
             <Code className="mr-3 text-secondary h-8 w-8" />
             Technical Skills
           </h2>
-          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
+          <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40">
             <CardContent className="p-8">
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
@@ -163,7 +163,7 @@ const Resume = () => {
                       return (
                         <div
                           key={tech.name}
-                          className="bg-purple-50/70 dark:bg-purple-900/30 backdrop-blur-sm rounded-lg p-3 text-center hover:bg-purple-100/70 dark:hover:bg-purple-800/40 transition-colors"
+                          className="bg-slate-50/80 dark:bg-slate-800/60 rounded-lg p-3 text-center hover:bg-blue-50/80 dark:hover:bg-blue-900/40 transition-colors border border-slate-200/40 dark:border-slate-700/40"
                           data-testid={`tech-${tech.name.toLowerCase().replace(/\./g, '')}`}
                         >
                           <IconComponent className={`text-2xl ${tech.color} mb-2 mx-auto`} />
@@ -185,7 +185,7 @@ const Resume = () => {
             Experience
           </h2>
           <div className="space-y-6">
-            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="experience-entrepreneur">
+            <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40 hover:shadow-lg transition-shadow" data-testid="experience-entrepreneur">
               <CardContent className="p-8">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                   <div>
@@ -229,7 +229,7 @@ const Resume = () => {
             <GraduationCap className="mr-3 text-secondary h-8 w-8" />
             Education
           </h2>
-          <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800">
+          <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40">
             <CardContent className="p-8">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                 <div>
@@ -262,7 +262,7 @@ const Resume = () => {
                   ].map((course) => (
                     <div
                       key={course}
-                      className="bg-purple-50/70 dark:bg-purple-900/30 backdrop-blur-sm rounded-lg px-3 py-2 text-sm text-center"
+                      className="bg-slate-50/80 dark:bg-slate-800/60 rounded-lg px-3 py-2 text-sm text-center border border-slate-200/40 dark:border-slate-700/40"
                       data-testid={`course-${course.toLowerCase().replace(/\s+/g, '-')}`}
                     >
                       {course}
@@ -281,7 +281,7 @@ const Resume = () => {
             Certificates & Achievements
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
-            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="certificate-math">
+            <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40 hover:shadow-lg transition-shadow" data-testid="certificate-math">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
                   <div className="bg-accent/10 rounded-lg p-3 mr-4">
@@ -303,7 +303,7 @@ const Resume = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm shadow-sm border border-purple-100 dark:border-purple-800 hover:shadow-md transition-shadow" data-testid="certificate-science">
+            <Card className="bg-white/95 dark:bg-gray-800/95 shadow-md border border-blue-100/60 dark:border-blue-800/40 hover:shadow-lg transition-shadow" data-testid="certificate-science">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
                   <div className="bg-secondary/10 rounded-lg p-3 mr-4">
@@ -328,17 +328,17 @@ const Resume = () => {
         </section>
 
         {/* Call to Action */}
-        <section className="text-center bg-gradient-to-r from-purple-600 via-pink-500 to-blue-600 dark:from-purple-800 dark:via-pink-700 dark:to-blue-800 rounded-xl p-8 text-white no-print" data-testid="cta-section">
+        <section className="text-center bg-gradient-to-r from-slate-700 via-blue-600/90 to-purple-600/90 dark:from-slate-800 dark:via-blue-700/90 dark:to-purple-700/90 rounded-xl p-8 text-white no-print" data-testid="cta-section">
           <h2 className="text-2xl font-bold mb-4" data-testid="cta-heading">
             Let's Connect!
           </h2>
-          <p className="text-purple-100 dark:text-pink-100 mb-6" data-testid="cta-description">
+          <p className="text-blue-100 dark:text-purple-200 mb-6" data-testid="cta-description">
             I'm always excited to discuss new opportunities and innovative projects.
             Feel free to reach out for collaborations or just a tech conversation.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button
-              className="bg-white text-purple-600 hover:bg-gray-100"
+              className="bg-white text-slate-700 hover:bg-gray-100"
               data-testid="button-send-email"
               asChild
             >

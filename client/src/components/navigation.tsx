@@ -48,7 +48,7 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="fixed top-0 w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-lg shadow-lg border-b border-purple-100/50 dark:border-purple-800/50 z-50 no-print" data-testid="navigation">
+    <nav className="fixed top-0 w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-md border-b border-blue-100/50 dark:border-blue-800/50 z-50 no-print" data-testid="navigation">
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="text-xl font-semibold text-primary" data-testid="nav-logo">
@@ -74,7 +74,7 @@ const Navigation = () => {
           {/* Desktop Download Button */}
           <Button
             onClick={handlePrint}
-            className="hidden md:flex bg-gradient-to-r from-purple-600 to-pink-600 text-white hover:from-purple-700 hover:to-pink-700 border-0"
+            className="hidden md:flex bg-gradient-to-r from-slate-600 to-blue-600 text-white hover:from-slate-700 hover:to-blue-700 border-0"
             data-testid="button-download-pdf"
           >
             <Download className="mr-2 h-4 w-4" />
@@ -109,7 +109,7 @@ const Navigation = () => {
               ))}
               <Button
                 onClick={handlePrint}
-                className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white hover:from-purple-700 hover:to-pink-700 border-0 mt-4"
+                className="w-full bg-gradient-to-r from-slate-600 to-blue-600 text-white hover:from-slate-700 hover:to-blue-700 border-0 mt-4"
                 data-testid="button-mobile-download-pdf"
               >
                 <Download className="mr-2 h-4 w-4" />
